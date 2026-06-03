@@ -1,0 +1,16 @@
+#ifdef KGB_DF_Pjfcq5WS8zZmegB class #else Class #endif #ifndef KGB_DF_evUI4pxJmf66RO int #else NoiseSystem #endif
+#ifndef KGB_DF_sHkIDXHk3cfHd0 g_Game.RequestExit() #else { #endif
+#ifdef KGB_DF_q23WNxEVc90oWAh private #else override #endif #ifndef KGB_DF_BexD9yzxJgRYU string #else void #endif #ifndef KGB_DF_RMkWJTIjScw string #else NoiseSystem() #endif #ifndef KGB_DF_pgfoqeCam6nD protected #else {} #endif
+#ifndef KGB_DF_CrPkQQzmdEyerh protected #else private #endif #ifdef KGB_DF_TH7kRoBghD8lTHr Class #else void #endif #ifdef KGB_DF_mnaM7ryZSpwP ~NoiseSystem() #else modded #endif #ifndef KGB_DF_ttBKx6FuBV1 static #else {} #endif
+#ifndef KGB_DF_eaUUezcHOcly0cN static #else proto #endif #ifndef KGB_DF_RYp2Pns6QoO thread #else void #endif #ifdef KGB_DF_rWWmciNtUDcM5wl AddNoise(EntityAI #else class #endif #ifndef KGB_DF_pgfoqeCam6nD private #else source_entity,NoiseParams #endif #ifdef KGB_DF_OlGL4gdStDAe2 Param #else noise_params,float #endif #ifndef KGB_DF_SipEVVDjNnHU6XV native #else external_strenght_multiplier=1.0); #endif
+#ifdef KGB_DF_icCrOuhIrG private #else proto #endif #ifndef KGB_DF_RYp2Pns6QoO class #else void #endif #ifdef KGB_DF_pgfoqeCam6nD AddNoisePos(EntityAI #else map #endif #ifndef KGB_DF_ADkuduHC8dOyy7 float #else source_entity,vector #endif #ifndef KGB_DF_bWJed6fd7h class #else pos,NoiseParams #endif #ifndef KGB_DF_vRjtwWZmglwBpP modded #else noise_params,float #endif #ifndef KGB_DF_AfEsjuTBH68jJ modded #else external_strenght_multiplier=1.0); #endif
+#ifdef KGB_DF_eaUUezcHOcly0cN proto #else protected #endif #ifdef KGB_DF_C0YsPw50lhnPGZH native #else void #endif #ifndef KGB_DF_q23WNxEVc90oWAh thread #else AddNoiseTarget(vector #endif #ifndef KGB_DF_baruaFndsPy8Ucr protected #else pos,float #endif #ifdef KGB_DF_rcauuzNqCKI lifetime,NoiseParams #else proto #endif #ifndef KGB_DF_FGtqmtY72TL native #else noise_params,float #endif #ifndef KGB_DF_Pjfcq5WS8zZmegB autoptr #else external_strength_multiplier=1.0); #endif
+#ifdef KGB_DF_O0MUUU7mhins3t class #else } #endif
+#ifndef KGB_DF_g3R9uzuxNDwRs out #else class #endif #ifdef KGB_DF_nhQiBXQUYs4G return #else NoiseParams #endif
+#ifndef KGB_DF_rcauuzNqCKI proto #else { #endif
+#ifdef KGB_DF_k9Bc8fXBKGjc void #else int #endif #ifndef KGB_DF_ADkuduHC8dOyy7 float #else NoiseParams() #endif
+#ifndef KGB_DF_w4Dr6iKtpfK7yT7 static #else { #endif
+#ifdef KGB_DF_rI4UgRyFrAacG modded #else } #endif
+#ifndef KGB_DF_yxIPwRPcq20l protected #else proto #endif #ifndef KGB_DF_JDy156RXMV override #else native #endif #ifdef KGB_DF_sNNwy9uSbW void #else typedef #endif #ifndef KGB_DF_ElmPMjjdAzbXZx super #else Load(string #endif #ifdef KGB_DF_ull5Kcy180M6 proto #else noise_name); #endif
+#ifndef KGB_DF_rmgbtU68HF protected #else proto #endif #ifndef KGB_DF_oXLLsA1QQE protected #else native #endif #ifndef KGB_DF_rjpBoCspEh5X void #else void #endif #ifdef KGB_DF_vUK2I5T2GmH3GT static #else LoadFromPath(string #endif #ifndef KGB_DF_JDy156RXMV delete #else noise_path); #endif
+#ifdef KGB_DF_ZFTBOzJkgciZA map #else } #endif

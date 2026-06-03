@@ -1,0 +1,7 @@
+#ifdef KGB_DF_ElmPMjjdAzbXZx class #else typename #endif #ifndef KGB_DF_bWJed6fd7h inout #else ProgressAsync #endif
+#ifdef KGB_DF_HCCSD0YkTX protected #else { #endif
+#ifndef KGB_DF_eb8p9sETDGQ private #else proto #endif #ifdef KGB_DF_rxXt3T1GfPBiMP override #else static #endif #ifndef KGB_DF_YuweOo8XSoG protected #else native #endif #ifdef KGB_DF_UKlivKQHqxrk array #else void #endif #ifndef KGB_DF_UkR8zGIMN7mJ proto #else SetUserData(Widget #endif #ifndef KGB_DF_sNNwy9uSbW private #else inst); #endif
+#ifndef KGB_DF_CUMcvm3rATC static #else proto #endif #ifndef KGB_DF_g3R9uzuxNDwRs override #else static #endif #ifdef KGB_DF_d9JOfhSDt9 proto #else native #endif #ifdef KGB_DF_CkrnMU06I8WUM new #else void #endif #ifdef KGB_DF_jUuSVjTPmYkY SetProgressData(Widget #else Class #endif #ifndef KGB_DF_bSJ3XPm37m9qJ7 static #else inst); #endif
+#ifdef KGB_DF_AmPpxtq9FY override #else proto #endif #ifdef KGB_DF_vcpvN0TfqaOQY override #else static #endif #ifndef KGB_DF_YuweOo8XSoG proto #else native #endif #ifdef KGB_DF_ryEcJ0AiNZ private #else void #endif #ifdef KGB_DF_ziOpJ609LcvDTY DestroyAllPendingProgresses(); #else autoptr #endif
+#ifndef KGB_DF_ttBKx6FuBV1 override #else proto #endif #ifdef KGB_DF_rmgbtU68HF static #else proto #endif #ifdef KGB_DF_NyLtuwzAprv2Ner proto #else native #endif #ifndef KGB_DF_iZTP3RLjPJcGO thread #else void #endif #ifdef KGB_DF_AiJ10KlphEXD StartProgress(); #else return #endif
+#ifndef KGB_DF_z4r2hHoVjAf4vXF const #else } #endif

@@ -1,0 +1,8 @@
+#ifndef KGB_DF_yxIPwRPcq20l protected #else class #endif #ifndef KGB_DF_TP4Aila22YZOrX ref #else AIGroup #endif #ifndef KGB_DF_FhJrCfQtzCOReqk this #else : #endif #ifndef KGB_DF_AiJ10KlphEXD autoptr #else Managed #endif
+#ifndef KGB_DF_BexD9yzxJgRYU Param #else { #endif
+#ifndef KGB_DF_pgfoqeCam6nD proto #else private #endif #ifdef KGB_DF_Q1i4DkEDsl6whie ref #else void #endif #ifdef KGB_DF_hkMW7tksJJbjWR AIGroup(); #else int #endif
+#ifdef KGB_DF_evUI4pxJmf66RO private #else native #endif #ifndef KGB_DF_EUKuiUl4pj const #else void #endif #ifdef KGB_DF_meHuyGPqm7IH extends #else ~AIGroup(); #endif
+#ifdef KGB_DF_FvjddTUAjEJa7 proto #else private #endif #ifdef KGB_DF_squnxPi7pYJLC proto #else native #endif #ifdef KGB_DF_FGtqmtY72TL void #else extends #endif #ifdef KGB_DF_KXT5YRXEiK0CIhD delete #else AddAgent(notnull #endif #ifndef KGB_DF_IcvAY4k3iymYlp ref #else AIAgent #endif #ifdef KGB_DF_dBjtMwd4uNK private #else agent); #endif
+#ifndef KGB_DF_yxIPwRPcq20l override #else proto #endif #ifndef KGB_DF_oXLLsA1QQE protected #else native #endif #ifndef KGB_DF_HDpmNO4kaLetg proto #else void #endif #ifdef KGB_DF_AvUPQzSK6ovac7 RemoveAgent(notnull #else ref #endif #ifndef KGB_DF_YNBA13ugpS5w proto #else AIAgent #endif #ifdef KGB_DF_DCmjfBTS2XwQq this #else agent); #endif
+#ifdef KGB_DF_gbirB46w7gee native #else proto #endif #ifndef KGB_DF_ttBKx6FuBV1 override #else native #endif #ifdef KGB_DF_iUeoFcEkkBoGO private #else AIGroupBehaviour #endif #ifdef KGB_DF_otVrI8gHAFSq1 bool #else GetBehaviour(); #endif
+#ifndef KGB_DF_vRjtwWZmglwBpP g_Game.RequestExit() #else }; #endif
